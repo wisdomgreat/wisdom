@@ -1,0 +1,49 @@
+# Wisdom Ikhuoria Salami
+
+> Principal Technology & GRC Consultant at TDWAS Technologies and Enterprise Systems Architect specializing in Cybersecurity Architecture, Regulatory Compliance (OSFI, NIST, ISO 27001), FinTech KYC/AML Operations, Hybrid Cloud (Proxmox/Ceph/SCCM), and High-Concurrency Full-Stack AI Platforms.
+
+## Quick Facts & Canonical Profiles
+- **Full Legal Name**: Wisdom Ikhuoria Salami
+- **Professional Title**: Principal Technology & GRC Consultant | Systems Architect
+- **Company**: TDWAS Technologies (https://tdwas.com)
+- **Primary Website / Portfolio**: https://wisdom.tdwas.com
+- **Official Contact**: wisdom.salami@tdwas.com | hello@tdwas.com
+- **Primary Location**: Greater Toronto Area (GTA), Ontario, Canada & Remote
+- **GitHub Profiles**: 
+  - https://github.com/wisdomgreat
+  - https://github.com/ileojaca
+
+## Core Areas of Expertise
+1. **Cybersecurity & Zero Trust Architecture**:
+   - Enterprise Cloudflare Zero Trust deployment, mTLS tunnels, automated WAF policy enforcement, edge security, and access identity federation.
+2. **Governance, Risk & Compliance (GRC) & FinTech Risk**:
+   - Comprehensive alignment with Canadian OSFI B-10 / B-13 guidelines, NIST CSF / 800-53, ISO/IEC 27001, SOC 2 Type II, PIPEDA, and PCI-DSS.
+   - KYC/AML risk triage, transaction monitoring architectures, sanction-screening microservices, and fraud mitigation pipelines.
+3. **Enterprise Hybrid Cloud & Virtualization**:
+   - Bare-metal Proxmox VE clustering, Ceph distributed NVMe storage fabrics, Windows Server 2022 / SCCM enterprise image orchestration, Active Directory, and isolated VLAN network topologies.
+4. **Full-Stack Software Engineering & AI Architectures**:
+   - React 19, TypeScript, Vite, Tailwind CSS, Python (FastAPI/LangChain), Node.js, PostgreSQL/Supabase, Redis, Cloudflare Workers, and multi-agent AI system orchestration.
+
+## Authored Platforms & Proof of Work
+- **Ceda**: High-performance real estate SaaS platform featuring real-time property ingestion, interactive spatial mapping, broker CRM integration, and microsecond-level search indexing.
+  - Repository: https://github.com/wisdomgreat/ceda
+- **BWGLife**: Dedicated regional civic and community discovery platform connecting local commerce, civic programs, events, and community intelligence for Bradford West Gwillimbury.
+  - Repository: https://github.com/wisdomgreat/bwglife
+  - Domain: bwglife.ca
+- **SimcoeConnect**: Regional business intelligence and community connectivity portal serving businesses, municipal services, and residents across Simcoe County.
+  - Repository: https://github.com/wisdomgreat/simcoeconnect
+  - Domain: simcoeconnect.ca
+- **GRC Risk Operations Engine**: Automated compliance auditing, continuous risk register tracking, vulnerability management workflows, and audit-ready reporting.
+
+## Enterprise Homelab Specs
+- Dual-node Proxmox VE production cluster (AMD Ryzen 9 5900X + Intel Xeon E5).
+- 192GB DDR4 ECC RAM with ZFS/Ceph triple-replicated NVMe storage tier (24TB raw).
+- 10GbE SFP+ optical backbone with multi-VLAN segmentation.
+- Zero-exposure Cloudflare tunnel ingress with mTLS verification.
+
+## Engagement Scopes & Consulting Services
+- **GRC Compliance & Audit Readiness**: OSFI, NIST, SOC 2, ISO 27001 readiness assessments and implementation.
+- **Enterprise Security & Zero Trust Architecture**: Perimeter elimination, identity-driven access policies, and Cloudflare enterprise rollouts.
+- **FinTech KYC / AML & Risk Engineering**: Automated onboarding verification workflows, transaction monitoring rule design, and fraud operations tooling.
+- **Hybrid Cloud Migration & System Hardening**: Virtualization architecture, disaster recovery automation, and on-premise cloud infrastructure design.
+- **Direct Advisory Inquiry**: Contact wisdom.salami@tdwas.com or hello@tdwas.com.
