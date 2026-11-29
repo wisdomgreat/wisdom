@@ -71,7 +71,7 @@ export default function Hero({ onScrollTo }) {
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-[var(--color-rule)]">
                 <div>
-                  <div className="text-[1.375rem] font-medium tracking-tight text-[var(--color-ink)]">14+</div>
+                  <div className="text-[1.375rem] font-medium tracking-tight text-[var(--color-ink)]">18+</div>
                   <div className="text-xs text-[var(--color-muted)]">Live platforms</div>
                 </div>
                 <div>

@@ -401,23 +401,127 @@ export const PROJECTS_DATA = [
       'High-conversion interactive consultation booking and resource delivery',
       'Built for cross-border financial planning across Canada and the U.S.'
     ]
+  },
+  {
+    id: 'mrbanky',
+    title: 'Cedarfield Advisory Platform',
+    headline: 'Turnkey advisory portal with Canadian data residency, encrypted document vaults, and automated meeting sync.',
+    domain: 'Cedarfield Advisory (MRBanky)',
+    url: 'https://github.com/ileojaca/MRBanky',
+    category: 'FinTech & LegalTech',
+    featured: true,
+    status: 'Live Client Platform',
+    badge: 'Wealth & Vault IAM',
+    coords: { x: 80, y: 1060 },
+    description:
+      'Turnkey web platform engineered for an independent Canadian financial advisory executive, combining high-converting client intake, Calendly & Zoom synchronization, an advisor pipeline CRM, and a secure client portal with encrypted document vaults adhering to Canadian data residency regulations.',
+    architecture: ['Next.js App Router', 'TypeScript', 'Supabase Postgres (Canada)', 'Cloudflare Turnstile', 'Resend', 'Tailwind CSS'],
+    tasksDone: [
+      'Engineered secure client portal with encrypted document vaults adhering strictly to Canadian data residency requirements',
+      'Implemented automated Calendly webhook synchronization with automated Zoom video room provisioning',
+      'Constructed advisor pipeline management dashboard with Row-Level Security, TOTP multi-factor authentication, and Upstash rate limiting'
+    ],
+    highlights: [
+      'Canadian data residency-compliant document storage with signed expiring URLs',
+      'Automated Calendly and Zoom webhook sync with custom confirmation workflows',
+      'Hardened with Cloudflare Turnstile protection, CSP headers, and multi-factor authentication'
+    ]
+  },
+  {
+    id: 'fundinghub',
+    title: 'Funding-Hub Canada',
+    headline: 'Vetted capital navigator cataloging 17+ grants, tax credits, and accelerators for Black-led Canadian businesses.',
+    domain: 'Canadian Capital Navigator',
+    url: 'https://github.com/ileojaca/Funding-Hub',
+    category: 'FinTech & LegalTech',
+    featured: true,
+    status: 'Production Platform',
+    badge: 'Grants & Capital Nav',
+    coords: { x: 520, y: 1060 },
+    description:
+      'Specialized capital discovery and grant qualification platform mapping 17+ vetted Canadian funding opportunities—including federal grants, regional equity funds, accelerators, and CRA tax credits—specifically curated for Black-led enterprises and founders in Canada.',
+    architecture: ['React', 'TypeScript', 'Tailwind CSS', 'Grant Matching AI', 'Supabase'],
+    tasksDone: [
+      'Curated and structured database of 17+ Canadian federal grants, regional equity funds, and CRA tax credit programs',
+      'Built intelligent eligibility matching engine reducing application qualification time by 80%',
+      'Designed clean, high-conversion application portal for Canadian founders and business owners'
+    ],
+    highlights: [
+      'Comprehensive database of 17+ federal grants, regional equity funds, and CRA tax credits',
+      'Algorithmic eligibility screening matching company stage and revenue to active capital calls',
+      'Turnkey preparation guides for government grant submissions across Canadian jurisdictions'
+    ]
+  },
+  {
+    id: 'refinerfire',
+    title: 'Refiner\'s Fire Ministry Platform',
+    headline: 'Mobile-first ministry platform with embedded Sanity v3 Studio CMS, prayer triage, and Resend delivery.',
+    domain: 'Refiner\'s Fire Ministry',
+    url: 'https://github.com/ileojaca/RefinerFire',
+    category: 'Platforms & SaaS',
+    featured: false,
+    status: 'Production Ready',
+    badge: 'Headless CMS & Media',
+    coords: { x: 960, y: 1060 },
+    description:
+      'Mobile-first, content-driven digital platform for Refiner\'s Fire Evangelical Ministry, featuring an embedded Sanity v3 Studio CMS, server-side prayer request submission pipeline with verified Resend email dispatch, and responsive sermon archives.',
+    architecture: ['Next.js App Router', 'Sanity v3 Headless Studio', 'TypeScript', 'Tailwind CSS', 'Resend', 'Vercel Edge'],
+    tasksDone: [
+      'Architected headless Sanity v3 embedded studio for real-time editorial content management and sermon archives',
+      'Engineered server-side prayer request submission pipeline with verified Resend email dispatch',
+      'Built responsive mobile-first UI with zero layout shifts and sub-second page transitions'
+    ],
+    highlights: [
+      'Embedded Sanity v3 Studio allowing real-time publishing without redeployment',
+      'Server-validated prayer request dispatch and newsletter subscription workflows',
+      'Optimized Next.js App Router architecture deployed on Vercel with zero cumulative layout shift'
+    ]
+  },
+  {
+    id: 'safecircle',
+    title: 'SafeCircle Naija Emergency Engine',
+    headline: 'Multilingual personal safety mobile app with silent SOS broadcasts, GPS trip tracking, and offline hazard alerts.',
+    domain: 'Mobile Safety & SOS Engine',
+    url: 'https://github.com/ileojaca/safecircle-naija',
+    category: 'AI & Automation',
+    featured: false,
+    status: 'Mobile Application Build',
+    badge: 'Mobile SOS & Telemetry',
+    coords: { x: 1420, y: 1060 },
+    description:
+      'Cross-platform mobile personal safety application engineered with Expo SDK 54 and React Native, featuring one-tap silent SOS emergency alerts with GPS location sharing, trip timers with auto-escalation, and community danger feeds with multilingual support.',
+    architecture: ['React Native 0.81', 'Expo SDK 54', 'Expo Router', 'NativeWind', 'tRPC', 'Drizzle ORM'],
+    tasksDone: [
+      'Engineered one-tap silent SOS emergency alert engine broadcasting real-time GPS coordinates to trusted circles',
+      'Built timed trip check-in monitor with automatic escalation upon unacknowledged expiration',
+      'Delivered multilingual interface supporting English, Nigerian Pidgin, Yoruba, Hausa, and Igbo with offline fallback'
+    ],
+    highlights: [
+      'One-tap silent SOS emergency broadcast with real-time GPS coordinates',
+      'Timed trip safety checks with automated escalation to designated emergency contacts',
+      'Multilingual interface with localized hazard map feed built with Expo Router and NativeWind'
+    ]
   }
 ];
 
 export const CANVAS_LAYOUT = {
-  tdwas:          { x: 60,   y: 70,  w: 520, kind: 'Website',       image: '/work/tdwas.jpg' },
-  bwglife:        { x: 640,  y: 40,  w: 360, kind: 'Community Hub', image: '/work/bwglife.jpg' },
-  simcoeconnect:  { x: 1060, y: 110, w: 460, kind: 'Civic Platform',image: '/work/simcoeconnect.jpg' },
-  kindredchms:    { x: 1580, y: 70,  w: 480, kind: 'Church Tech',   image: '/work/kindredchms.jpg' },
-  sterrawealth:   { x: 60,   y: 500, w: 460, kind: 'Wealth Portal', image: '/work/sterrawealth.jpg' },
-  kiddochecker:   { x: 570,  y: 480, w: 430, kind: 'Security Kiosk',image: '/work/gvakids.jpg', title: 'GVA Kids' },
-  nysaconnect:    { x: 1060, y: 490, w: 460, kind: 'Civic Platform',image: '/work/nysaconnect.jpg' },
-  ileoja:         { x: 1580, y: 500, w: 460, kind: 'Marketplace',   image: '/work/ileoja.jpg' },
-  neonbreach:     { x: 80,   y: 890, w: 340, kind: 'Simulation',    tone: 'night' },
-  bradfordfarmer: { x: 480,  y: 870, w: 380, kind: 'AgTech',        tone: 'sheet' },
-  jobautomation:  { x: 920,  y: 890, w: 330, kind: 'Pipeline',      tone: 'night' },
-  loangenerator:  { x: 1310, y: 880, w: 330, kind: 'Utility',       tone: 'night' },
-  cryptobot:      { x: 1700, y: 890, w: 320, kind: 'Daemon',        tone: 'sheet' }
+  tdwas:          { x: 60,   y: 70,   w: 520, kind: 'Website',       image: '/work/tdwas.jpg' },
+  bwglife:        { x: 640,  y: 40,   w: 360, kind: 'Community Hub', image: '/work/bwglife.jpg' },
+  simcoeconnect:  { x: 1060, y: 110,  w: 460, kind: 'Civic Platform',image: '/work/simcoeconnect.jpg' },
+  kindredchms:    { x: 1580, y: 70,   w: 480, kind: 'Church Tech',   image: '/work/kindredchms.jpg' },
+  sterrawealth:   { x: 60,   y: 500,  w: 460, kind: 'Wealth Portal', image: '/work/sterrawealth.jpg' },
+  kiddochecker:   { x: 570,  y: 480,  w: 430, kind: 'Security Kiosk',image: '/work/gvakids.jpg', title: 'GVA Kids' },
+  nysaconnect:    { x: 1060, y: 490,  w: 460, kind: 'Civic Platform',image: '/work/nysaconnect.jpg' },
+  ileoja:         { x: 1580, y: 500,  w: 460, kind: 'Marketplace',   image: '/work/ileoja.jpg' },
+  neonbreach:     { x: 80,   y: 890,  w: 340, kind: 'Simulation',    tone: 'night' },
+  bradfordfarmer: { x: 480,  y: 870,  w: 380, kind: 'AgTech',        tone: 'sheet' },
+  jobautomation:  { x: 920,  y: 890,  w: 330, kind: 'Pipeline',      tone: 'night' },
+  loangenerator:  { x: 1310, y: 880,  w: 330, kind: 'Utility',       tone: 'night' },
+  cryptobot:      { x: 1700, y: 890,  w: 320, kind: 'Daemon',        tone: 'sheet' },
+  mrbanky:        { x: 80,   y: 1100, w: 380, kind: 'Advisor Portal',tone: 'sheet' },
+  fundinghub:     { x: 520,  y: 1100, w: 380, kind: 'Capital Nav',   tone: 'night' },
+  refinerfire:    { x: 960,  y: 1100, w: 400, kind: 'Ministry Tech', tone: 'sheet' },
+  safecircle:     { x: 1420, y: 1100, w: 420, kind: 'Mobile SOS',    tone: 'night' }
 };
 
 export const ADVISORY_SCOPES = [

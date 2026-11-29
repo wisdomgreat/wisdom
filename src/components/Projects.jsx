@@ -7,6 +7,8 @@ const WORDMARKS = [
   { name: 'tdwas', href: 'https://tdwas.com' },
   { name: 'Kindred ChMS', href: 'https://kindredchms.com' },
   { name: 'Sterra Wealth', href: 'https://sterrawealth.com' },
+  { name: 'Cedarfield Advisory', href: 'https://github.com/ileojaca/MRBanky' },
+  { name: 'Funding-Hub', href: 'https://github.com/ileojaca/Funding-Hub' },
   { name: 'KiddoChecker', href: 'https://kids.gvachurch.com' },
   { name: 'NYSA Connect', href: 'https://nysaconnect.ca' },
   { name: 'BWG Life', href: 'https://bwglife.ca' },
@@ -36,7 +38,7 @@ export default function Projects({ onSelectProject }) {
               Selected work
             </h2>
             <p className="text-[1.0625rem] leading-relaxed text-[var(--color-muted)]">
-              Fourteen live platforms and risk systems, laid out the way I architect them. Drag to explore, or view as a structured list.
+              Eighteen live platforms and risk systems, laid out the way I architect them. Drag to explore, or view as a structured list.
             </p>
           </div>
 
@@ -64,7 +66,7 @@ export default function Projects({ onSelectProject }) {
               }`}
             >
               <List className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>List (14)</span>
+              <span>List ({PROJECTS_DATA.length})</span>
             </button>
           </div>
         </div>

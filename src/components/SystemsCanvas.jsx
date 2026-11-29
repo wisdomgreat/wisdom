@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import { Plus, Minus, Hand, List } from 'lucide-react';
 import { CANVAS_LAYOUT } from '../data/portfolioData';
 
-const WORLD = { w: 2200, h: 1260 };
+const WORLD = { w: 2200, h: 1480 };
 const START = { x: 12, y: 8, zoom: 0.62 };
 
 function FrameFace({ project, spot }) {
@@ -75,7 +75,7 @@ export default function SystemsCanvas({ projects, onSelectProject, onShowList })
     setView((v) => ({
       ...v,
       x: Math.max(-1500, Math.min(300, drag.current.ox + dx)),
-      y: Math.max(-950, Math.min(200, drag.current.oy + dy))
+      y: Math.max(-1100, Math.min(200, drag.current.oy + dy))
     }));
   };
 
